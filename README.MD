@@ -5,7 +5,30 @@
 
 ```bash
 cd backend
-npm install
+```
+
+```bash
+npm init -y
+```
+
+```bash
+npm install --save-dev nodemon
+```
+
+```bash
+npm install express
+```
+
+```bash
+npm install dotenv
+```
+
+```bash
+npm install mongoose
+```
+
+```bash
+npm install cors
 ```
 
 3. Tener MongoDB instalado y en ejecución
