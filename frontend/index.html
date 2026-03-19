@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Principal</title>
+    <link rel="shortcut icon" href="./assets/icons/favicon/favicon1-api32x32.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <script type="module" src="./js/app.js" defer></script>
+</head>
+<body>
+    <h1>Productos</h1>
+    <div id="productos"></div>
+    <h2>Agregar Producto</h2>
+    <form id="form">
+        <input type="text" id="name" placeholder="Nombre" required>
+        <input type="text" id="brand" placeholder="Marca" required>
+        <input type="number" id="price" placeholder="Precio" required>
+        <input type="number" id="stock" placeholder="Stock" required>
+        <input type="text" id="category" placeholder="Categoría" required>
+
+        <textarea id="description" placeholder="Descripción"></textarea>
+
+        <h3>Specs (opcional)</h3>
+        <div id="specs-container"></div>
+        <button type="button" id="add-spec">+ Agregar spec</button>
+
+        <button type="submit">Agregar</button>
+    </form>
+</body>
+</html>
